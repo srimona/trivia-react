@@ -1,8 +1,6 @@
----
 
 ### 2. Frontend: `trivia-react/README.md`
 
-```markdown
 # Trivia App — Frontend (`trivia-react`)
 
 A fast, interactive single-page trivia quiz application built with **React** and **Vite**. It fetches multiple-choice questions from a deployed Flask + SQLite REST API and gives instant feedback on every answer.

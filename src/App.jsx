@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API_URL = "https://your-trivia-api.onrender.com/api/trivia";
+const API_URL = "https://trivia-flask-api.onrender.com/api/trivia";
 
 function App() {
   const [questionData, setQuestionData] = useState(null);

@@ -1,16 +1,45 @@
-# React + Vite
+---
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### 2. Frontend: `trivia-react/README.md`
 
-Currently, two official plugins are available:
+```markdown
+# Trivia App — Frontend (`trivia-react`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A fast, interactive single-page trivia quiz application built with **React** and **Vite**. It fetches multiple-choice questions from a deployed Flask + SQLite REST API and gives instant feedback on every answer.
 
-## React Compiler
+- **Live Demo:** [trivia-react-dun.vercel.app](https://trivia-react-dun.vercel.app)
+- **Backend Repository:** [srimona/trivia-flask](https://github.com/srimona/trivia-flask)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Fetches trivia questions dynamically from the Flask REST API (`data.results[0]`)
+- Displays question category and difficulty level
+- Shuffles multiple-choice answer options on every question
+- Instant visual feedback (green for correct, red for incorrect)
+- Loading and error states for smooth user experience
+- **New Question** button to fetch the next question on demand
+
+---
+
+## Tech Stack
+
+- **Language:** JavaScript (JSX)
+- **Library:** React (`useState`, `useEffect`)
+- **Build Tool & Dev Server:** Vite (`8.4.6`)
+- **Runtime & Package Manager:** Node.js & npm
+- **Linter:** Oxlint
+- **Hosting:** Vercel
+
+---
+
+## Project Structure
+
+```text
+trivia-react/
+├── src/
+│   └── App.jsx         # Main Trivia quiz component and API fetch logic
+├── index.html          # Entry HTML file
+├── package.json        # Dependencies and npm scripts
+└── vite.config.js      # Vite configuration
